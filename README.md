@@ -35,7 +35,6 @@ Nicknames only. No IPs, hostnames, serials, or network details are published her
 | Date | Entry | Phase |
 |---|---|---|
 | 2026-12-11 | [Alfred: rebuild a 2012 tower into a lab-ready box](entries/2026-12-11-alfred-cleanup.md) | P0 |
-| — | [Plan: stand out to recruiters](docs/recruiter-wow-plan.md) | — |
 | — | [Runbook: AWS security assessment with Prowler](docs/aws-prowler-assessment-runbook.md) | Cloud |
 | — | [Plan: Alfred → Proxmox VE](docs/alfred-proxmox-install-plan.md) | P1 |
 | 2026-12-12 | [Robin: performance and battery tuning](entries/2026-12-12-robin-tuning.md) (in progress) | P0 |

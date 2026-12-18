@@ -1,6 +1,6 @@
 # Plan: Alfred → Proxmox VE host (Phase 1)
 
-**Status:** Draft. **Nothing gets wiped until Christian confirms the backup and says go.**
+**Status:** Draft. **Nothing gets wiped until the backup is confirmed.**
 **Target:** Proxmox VE 9.2 (latest x86 ISO, released May 21 2026, Debian 13 base). ([Proxmox downloads](https://proxmox.com/en/downloads/proxmox-virtual-environment/iso))
 **Cost:** $0 software. Optional hardware: SATA SSD (💲 one-time), Ethernet cable.
 
@@ -23,7 +23,7 @@ Source: [Proxmox system requirements](https://pve.proxmox.com/wiki/System_Requir
 ## Step 1: Backup (before anything else)
 - [ ] Copy anything wanted from Alfred (Documents, Desktop, Pictures, Security+ study material, browser bookmarks) to an external drive or cloud
 - [ ] Export Wi-Fi/app license keys if needed
-- [ ] Christian confirms "backup done, OK to wipe"
+- [ ] Confirm "backup done, OK to wipe"
 
 ## Step 2: Installer USB (on Batman, 15 min)
 - [ ] Download the Proxmox VE 9.2 ISO from proxmox.com; compare the SHA256 shown on the download page (`certutil -hashfile <iso> SHA256`)
@@ -51,7 +51,7 @@ Source: [Proxmox system requirements](https://pve.proxmox.com/wiki/System_Requir
 ## Evidence for the build log
 Redacted screenshots: Proxmox summary page, first VM console, update output. Write-up in `entries/` with resume bullet.
 
-## Open questions for Christian
+## Open questions
 1. OK to wipe Windows 10 on Alfred once backed up?
 2. Buy a SATA SSD now (one-time 💲) or start on the HDD?
 3. Can Alfred be wired to the router?
