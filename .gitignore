@@ -1,0 +1,13 @@
+# Never commit secrets or raw exports
+.env
+*.env
+*.pem
+*.key
+*.pfx
+*.ovpn
+*.conf.bak
+secrets/
+raw/
+*.tfstate
+*.tfstate.*
+.terraform/
