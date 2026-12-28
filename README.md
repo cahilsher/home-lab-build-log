@@ -4,19 +4,18 @@ A running record of my home security lab, built on computers I own with free and
 
 **Goal:** learn how security tools work by building, testing and documenting them.
 
-**Where it stands:** Wazuh is running in a virtual machine and four of my computers report to it. No lab has been finished yet. Detection tests, fixes and re-tests are still ahead.
+**Where it stands:** Wazuh is running in a virtual machine and four of my computers report to it. I am working on Lab 1 now. I have not started Labs 2 to 4. Claude has drafted code for them ahead of time, and I will publish it only after I have run and reviewed it. No lab is finished yet.
 
 ## Roadmap
 
-| Area | What | Status |
-|---|---|---|
-| Lab host | VirtualBox virtual machines on Windows | 🟡 In use |
-| Security monitoring | Wazuh, with four computers reporting | 🟡 Running, not yet tested |
-| Patching baseline | Vulnerability counts before and after updates | 🟡 In progress |
-| Detection | One safe attack simulation on an isolated virtual machine, caught in Wazuh | ⚪ Planned |
-| Cloud security | Prowler assessment of my own empty AWS account | ⚪ Planned |
-| AI-assisted triage | Alert explanations and suggested next steps, with human approval | ⚪ Planned |
-| Network and remote access | Firewall, segmentation and VPN | ⚪ Planned |
+| Lab | What | My progress | Prepared by AI |
+|---|---|---|---|
+| Lab host and monitoring | VirtualBox on Windows, with Wazuh watching four computers | 🟢 Running | |
+| 1. Vulnerabilities and settings | Scan a Windows Server test machine, fix, scan again | 🟡 In progress: "before" scans | Scripts, tested with invented data |
+| 2. Detection | Catch a harmless simulated PowerShell attack, then tune out a false alarm | ⚪ Not started | Draft rule and scripts, not run in the lab |
+| 3. Cloud security | Scan my own empty AWS account, fix it with Infrastructure as Code, scan again | ⚪ Not started | Draft code, tried only on a fake AWS |
+| 4. AI-assisted triage | A local AI explains an alert, fixed rules set its priority, a person decides | ⚪ Not started | Draft tool, no AI connected |
+| Network and remote access | Firewall, segmentation and VPN | ⚪ Not started | |
 
 A lab counts as done only when its fix has been re-tested and the write-up is finished.
 
@@ -35,6 +34,7 @@ Nicknames only.
 
 | Date | Entry | Status |
 |---|---|---|
+| 2026-12-27 | [Wazuh went down after an update, and how it now recovers by itself](entries/2026-12-27-wazuh-outage.md) | Fixed and re-tested |
 | 2026-12-11 | [Alfred: getting a 2012 tower lab-ready](entries/2026-12-11-alfred-cleanup.md) | Mostly done |
 | 2026-12-12 | [Robin: performance and battery tuning](entries/2026-12-12-robin-tuning.md) | In progress |
 | Not started | [Runbook: AWS security assessment with Prowler](docs/aws-prowler-assessment-runbook.md) | Planned |
@@ -51,9 +51,9 @@ Nicknames only.
 
 ## AI assistance
 
-Claude helps with research, scripts, configuration and drafting, including this page. Each write-up says what AI did and what I did.
+Claude wrote most of the scripts, tests and drafts so far, including this page, at my direction. Each write-up says what AI did and what I did.
 
 ## Tools
 
 - **In use:** Wazuh, VirtualBox, Claude
-- **Planned:** Prowler, Atomic Red Team
+- **Next:** Prowler, OpenTofu, Ollama

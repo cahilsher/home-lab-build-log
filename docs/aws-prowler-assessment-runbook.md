@@ -15,8 +15,8 @@
 ## 2. Baseline scan (30 min)
 Easiest path: AWS CloudShell (no local install, runs as your signed-in identity).
 ```bash
-cd /tmp
-pip install prowler          # Python 3.10-3.13 required
+# CloudShell's own Python is too old for current Prowler, so install a newer one with uv.
+# Current steps: https://docs.prowler.com/user-guide/providers/aws/cloudshell
 prowler -v
 prowler aws --list-compliance   # pick the current CIS AWS framework name from this list
 prowler aws                      # full default scan
