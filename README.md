@@ -4,20 +4,20 @@ A running record of my home security lab, built on computers I own with free and
 
 **Goal:** learn how security tools work by building, testing and documenting them.
 
-**Where it stands:** Wazuh is running in a virtual machine and four of my computers report to it. I am working on Lab 1 now. I have not started Labs 2 to 4. Claude has drafted code for them ahead of time, and I will publish it only after I have run and reviewed it. No lab is finished yet.
+**Where it stands:** Wazuh runs in a Hyper-V virtual machine, and my computers report to it. [Lab 2](entries/2026-12-31-powershell-detection.md), detecting encoded PowerShell commands, is tested and written up. I am working on Lab 1.
 
 ## Roadmap
 
 | Lab | What | My progress | Prepared by AI |
 |---|---|---|---|
-| Lab host and monitoring | VirtualBox on Windows, with Wazuh watching four computers | 🟢 Running | |
-| 1. Vulnerabilities and settings | Scan a Windows Server test machine, fix, scan again | 🟡 In progress: "before" scans | Scripts, tested with invented data |
-| 2. Detection | Catch a harmless simulated PowerShell attack, then tune out a false alarm | ⚪ Not started | Draft rule and scripts, not run in the lab |
-| 3. Cloud security | Scan my own empty AWS account, fix it with Infrastructure as Code, scan again | ⚪ Not started | Draft code, tried only on a fake AWS |
+| Lab host and monitoring | Hyper-V on Windows, with Wazuh watching my computers | 🟢 Running | |
+| 1. Vulnerabilities and settings | Scan a Windows Server test machine, fix, scan again | 🟡 In progress | AI-assisted |
+| 2. Detection | Catch a harmless simulated PowerShell attack, then tune out a false alarm | 🟢 [Tested and written up](entries/2026-12-31-powershell-detection.md) | Rule and scripts AI-written, run in the lab |
+| 3. Cloud security | Scan my own AWS account, fix it with Infrastructure as Code, scan again | ⚪ Not started | Draft code, tried only on a fake AWS |
 | 4. AI-assisted triage | A local AI explains an alert, fixed rules set its priority, a person decides | ⚪ Not started | Draft tool, no AI connected |
 | Network and remote access | Firewall, segmentation and VPN | ⚪ Not started | |
 
-A lab counts as done only when its fix has been re-tested and the write-up is finished.
+A lab counts as done only when its fix has been re-tested, the write-up is finished and I can explain it.
 
 ## Machines
 
@@ -25,21 +25,23 @@ Nicknames only.
 
 | Nickname | Role | Notes |
 |---|---|---|
-| Alfred | Lab host | Dell OptiPlex 7010, i7-3770, 24 GB RAM, Windows 10 |
+| Lab | Lab host | Windows 11 Pro with Hyper-V |
+| Alfred | Former lab host | Dell OptiPlex 7010 |
 | Batman | Main desktop | Windows 11 |
 | Robin | Light laptop | Windows 10 |
 | Strix | Extra laptop | Windows 11 |
+| Batgirl | Laptop | Windows 11 |
 
 ## Build log
 
 | Date | Entry | Status |
 |---|---|---|
+| 2026-12-31 | [Detecting encoded PowerShell commands](entries/2026-12-31-powershell-detection.md) | Tested |
 | 2026-12-27 | [Wazuh went down after an update, and how it now recovers by itself](entries/2026-12-27-wazuh-outage.md) | Fixed and re-tested |
 | 2026-12-11 | [Alfred: getting a 2012 tower lab-ready](entries/2026-12-11-alfred-cleanup.md) | Mostly done |
-| 2026-12-12 | [Robin: performance and battery tuning](entries/2026-12-12-robin-tuning.md) | In progress |
 | Not started | [Runbook: AWS security assessment with Prowler](docs/aws-prowler-assessment-runbook.md) | Planned |
 
-**Changed plan:** I first planned to replace Windows on Alfred with Proxmox VE. The lab now runs in VirtualBox on Windows instead. Older entries may still mention the Proxmox plan.
+**Changed plans:** I first planned to replace Windows on Alfred with Proxmox VE, then ran the lab in VirtualBox. It now runs in Hyper-V on a newer machine. Older entries describe the setup at the time.
 
 ## Ground rules
 
@@ -55,5 +57,5 @@ Claude wrote most of the scripts, tests and drafts so far, including this page, 
 
 ## Tools
 
-- **In use:** Wazuh, VirtualBox, Claude
+- **In use:** Wazuh, Hyper-V, Claude
 - **Next:** Prowler, OpenTofu, Ollama
