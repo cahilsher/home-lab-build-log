@@ -4,14 +4,14 @@ A running record of my home security lab, built on computers I own with free and
 
 **Goal:** learn how security tools work by building, testing and documenting them.
 
-**Where it stands:** Wazuh runs in a Hyper-V virtual machine, and my computers report to it. [Lab 2](entries/2026-12-31-powershell-detection.md), detecting encoded PowerShell commands, and [Lab 3](entries/2027-01-01-aws-baseline.md), securing an AWS account, are tested and written up. I am working on Lab 1.
+**Where it stands:** Wazuh runs in a Hyper-V virtual machine, and my computers report to it. [Lab 2](entries/2026-12-31-powershell-detection.md), detecting encoded PowerShell commands, and [Lab 3](entries/2027-01-01-aws-baseline.md), securing an AWS account, are tested and written up. In [Lab 1](entries/2027-01-01-server-patching.md), patching is tested and written up, and the security settings are next.
 
 ## Roadmap
 
 | Lab | What | My progress | Prepared by AI |
 |---|---|---|---|
 | Lab host and monitoring | Hyper-V on Windows, with Wazuh watching my computers | 🟢 Running | |
-| 1. Vulnerabilities and settings | Scan a Windows Server test machine, fix, scan again | 🟡 In progress | AI-assisted |
+| 1. Vulnerabilities and settings | Scan a Windows Server test machine, fix, scan again | 🟡 [Patching tested](entries/2027-01-01-server-patching.md), settings next | Scripts AI-written, run in the lab |
 | 2. Detection | Catch a harmless simulated PowerShell attack, then tune out a false alarm | 🟢 [Tested and written up](entries/2026-12-31-powershell-detection.md) | Rule and scripts AI-written, run in the lab |
 | 3. Cloud security | Scan my own AWS account, fix it with Infrastructure as Code, scan again | 🟢 [Tested and written up](entries/2027-01-01-aws-baseline.md) | [Code](aws-baseline/) AI-written, run on my account |
 | 4. AI-assisted triage | A local AI explains an alert, fixed rules set its priority, a person decides | ⚪ Not started | Draft tool, no AI connected |
@@ -36,6 +36,7 @@ Nicknames only.
 
 | Date | Entry | Status |
 |---|---|---|
+| 2027-01-01 | [Patching a neglected Windows server: scan, fix, scan again](entries/2027-01-01-server-patching.md) | Patching tested |
 | 2027-01-01 | [Securing an AWS account: scan, fix as code, scan again](entries/2027-01-01-aws-baseline.md) | Tested |
 | 2026-12-31 | [Detecting encoded PowerShell commands](entries/2026-12-31-powershell-detection.md) | Tested |
 | 2026-12-27 | [Wazuh went down after an update, and how it now recovers by itself](entries/2026-12-27-wazuh-outage.md) | Fixed and re-tested |
